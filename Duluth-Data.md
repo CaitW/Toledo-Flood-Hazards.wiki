@@ -7,6 +7,7 @@ Used to create the colored proportional symbols on map load.
 * `OBJECTID`: ID
 
 ## appdata.json	
+Populates data in primary app view
 
 ### Properties
 
@@ -15,11 +16,20 @@ Used to create the colored proportional symbols on map load.
     * `floodEvent` Year event, i.e. "200-year flood"
     * `annualChance` Chance of this type of flood occurring in a year
     * `defaultValue` If `true`, this event type is pre-selected
-* `scenarios`
-* `basemaps`
-* `scales`
-* `layers`
-* `floodAttributes`
+* `scenarios` Simulates different current / future situations with improved and unimproved infrastructure
+    * `value` 
+    * `width`
+    * `dg`
+    * `compare`
+    * `compare-landuse`
+    * `compare-climate`
+    * `compare-opposite`
+    * `udf`
+    * `text` description
+* `basemaps` tile basemap layers
+* `scales` different data distribution / classification methods
+* `layers` map layers
+* `floodAttributes` units of measurement in which to display data
 * `compareTypes`
 
 ### dataByYear.json	
