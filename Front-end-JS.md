@@ -1,0 +1,12 @@
+### dataPortal.js	
+### drawData.js	
+### events.js	
+### globalVariables.js	
+### helpTour.js	
+### inactiveFunctions.js	
+### init.js	
+### makeData.js	
+### makeHistogram.js	
+### makePopup.js	
+### map.js	
+### prototypes.js	
