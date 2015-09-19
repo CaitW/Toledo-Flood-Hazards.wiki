@@ -1,6 +1,23 @@
-## Files Modified for Duluth
-### allYearData.json 
-### appdata.json	
+# Files Modified for Duluth
+## allYearData.json 
+Used to create the colored proportional symbols on map load. 
+### Properties
+* `BldgLossUS`: Monetary Damages
+* `BldgDmgPct`: Percent Damage
+* `OBJECTID`: ID
+
+## appdata.json	
+
+### Properties
+
+* `floods`
+* `scenarios`
+* `basemaps`
+* `scales`
+* `layers`
+* `floodAttributes`
+* `compareTypes`
+
 ### dataByYear.json	
 ### databyID.json
 ### fullList.json
