@@ -1,13 +1,26 @@
-### express `~4.9.0`
-### body-parser `~1.8.1`
-### cookie-parser `~1.3.3`
-### morgan `~1.3.0`
-### serve-favicon `~2.1.3`
-### debug `~2.0.0`
-### ejs `~0.8.5`
-### forever-win `~0.10.11`
-### pg `~4.0.0`
-### underscore `~1.7.0`
-### archiver `~0.13.0`
-### fs-extra `~0.13.0`
-### mobile-detect `~0.4.3`
+### express 
+* `~4.9.0`
+### body-parser 
+* `~1.8.1`
+### cookie-parser
+* `~1.3.3`
+### morgan
+* `~1.3.0`
+### serve-favicon
+* `~2.1.3`
+### debug
+* `~2.0.0`
+### ejs
+* `~0.8.5`
+### forever-win
+* `~0.10.11`
+### pg
+* `~4.0.0`
+### underscore
+* `~1.7.0`
+### archiver
+* `~0.13.0`
+### fs-extra
+* `~0.13.0`
+### mobile-detect
+* `~0.4.3`
