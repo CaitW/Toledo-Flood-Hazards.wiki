@@ -1,4 +1,5 @@
 # Files Modified for Duluth
+
 ## allYearData.json 
 Used to create the colored proportional symbols on map load. 
 ### Properties
@@ -32,14 +33,43 @@ Populates data in primary app view
 * `floodAttributes` units of measurement in which to display data
 * `compareTypes`
 
-### dataByYear.json	
+### dataByYear.json
+More proportional symbol data - categorized by year
+
+### Properties
+* `BldgLossUS`
+* `BldgDmgPct`
+* `OBJECTID`
+
 ### databyID.json
+Same data as `allYearData.json`/`dataByYear.json`, categorized by ID
+
+### Properties
+* `BldgLossUS`
+* `BldgDmgPct`
+* `OBJECTID`
+
 ### fullList.json
+Non-categorized proportional symbol data
+
+### Properties
+* `BldgLossUS`
+* `BldgDmgPct`
+* `OBJECTID`
 
 # Leftover Toledo Files?
 
-### CLU_Reduced.json	
-### CurrentLandUse.json	
+## CurrentLandUse.json	
+Current land use polygons
+
+### Properties
+* Format: topoJSON
+* `Lu_Sum` "Commercial" or "Green Space",
+* `FID` id
+
+## CLU_Reduced.json	
+Current land use, reduced more?
+
 ### FLU_Reduced.json	
 ### ditches.json
 ### drains.json	
