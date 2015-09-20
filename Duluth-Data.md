@@ -70,8 +70,26 @@ Current land use polygons
 ## CLU_Reduced.json	
 Current land use, reduced more?
 
-### FLU_Reduced.json	
-### ditches.json
-### drains.json	
-### futureLandUse_topo.json	
-### silverCreekWatershed_topo.json
+## futureLandUse_topo.json	
+
+### Properties
+* Format: topoJSON
+* `CLASSUSE_D` : Land use type
+
+## FLU_Reduced.json 
+Reduced futureLandUse
+
+## ditches.json
+Ditches.
+
+### Properties
+* Format: topoJSON
+
+## drains.json	
+Drains.
+
+### Properties
+* Format: topoJSON
+
+## silverCreekWatershed_topo.json
+Watershed outline
