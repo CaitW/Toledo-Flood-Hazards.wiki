@@ -33,7 +33,7 @@ Populates data in primary app view
 * `floodAttributes` units of measurement in which to display data
 * `compareTypes`
 
-### dataByYear.json
+## dataByYear.json
 More proportional symbol data - categorized by year
 
 ### Properties
@@ -41,7 +41,7 @@ More proportional symbol data - categorized by year
 * `BldgDmgPct`
 * `OBJECTID`
 
-### databyID.json
+## databyID.json
 Same data as `allYearData.json`/`dataByYear.json`, categorized by ID
 
 ### Properties
@@ -49,7 +49,7 @@ Same data as `allYearData.json`/`dataByYear.json`, categorized by ID
 * `BldgDmgPct`
 * `OBJECTID`
 
-### fullList.json
+## fullList.json
 Non-categorized proportional symbol data
 
 ### Properties
@@ -91,5 +91,3 @@ Drains.
 ### Properties
 * Format: topoJSON
 
-## silverCreekWatershed_topo.json
-Watershed outline
