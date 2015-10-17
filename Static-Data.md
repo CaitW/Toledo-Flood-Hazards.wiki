@@ -1,5 +1,3 @@
-# Files Modified for Duluth
-
 ## allYearData.json 
 Used to create the colored proportional symbols on map load. 
 ### Properties
