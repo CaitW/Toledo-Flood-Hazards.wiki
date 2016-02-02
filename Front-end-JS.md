@@ -15,6 +15,8 @@
 ### inactiveFunctions.js	
 ### init.js	
 ### makeData.js	
+* Generates the relevant data from the ArcGIS server rather than using the files included in the repository. Unused in Toledo as well as Duluth.
+
 ### makeHistogram.js	
 ### makePopup.js	
 ### map.js	
